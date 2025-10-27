@@ -1,0 +1,5 @@
+[dependencies]
+actix-cors = "0.5.4"
+
+actix-session = "0.4.1"
+
